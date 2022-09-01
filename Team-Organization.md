@@ -4,6 +4,7 @@ Team Members: Colin Anderson, Owen Bond, Bradley Grose, David Keen, Xzavian Slau
 Weekly Meetings: Thursday 3:00 PM <br>
 Communication through Discord and IMessage (Expected reply within 24 hours)
 
+## Roles
 **Team Manager**: Bradley Grose <br>
 **Editor**: Xzavian Slaughter <br>
 **Lead Tester**: David Keen <br>
