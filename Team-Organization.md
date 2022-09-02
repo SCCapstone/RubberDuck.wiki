@@ -14,8 +14,8 @@ Communication through Discord and IMessage (Expected reply within 24 hours)
 **Optimist**: David Keen <br>
 **Pessimist**: Colin Anderson <br>
 **Analyst**: Owen <br>
-**Graphics**: Xvanian <br>
+**Graphics**: Xzavian <br>
 **Sounds**: Colin Anderson <br>
-**Front End Lead**: Xvavian Anderson <br>
+**Front End Lead**: Xzavian Anderson <br>
 **Back End Lead**: Owen Bond <br>
 
