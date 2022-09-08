@@ -6,6 +6,6 @@
  4. As Janet Booth I want a <feature> so that I can <satisfy a need>.
  5. As Janet Booth I want a <feature> so that I can <satisfy a need>.
  6. As Janet Booth I want a <feature> so that I can <satisfy a need>.
- 7. As Jay (Fish) Carter I want a <feature> so that I can <satisfy a need>.
- 8. As Jay (Fish) Carter I want a <feature> so that I can <satisfy a need>.
- 9. As Jay (Fish) Carter I want a <feature> so that I can <satisfy a need>.
+ 7. As Jay (Fish) Carter I want a game that requires very little time commitment so that I can play it during short periods of time.
+ 8. As Jay (Fish) Carter I want a game that saves my high scores so that I can see that I am getting better at the game as I play it.
+ 9. As Jay (Fish) Carter I want a game that will allow me to customize my character so that I can make him look like a fisherman.
