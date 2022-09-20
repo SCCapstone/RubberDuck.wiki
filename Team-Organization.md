@@ -13,9 +13,9 @@ Communication through Discord and IMessage (Expected reply within 24 hours)
 **Pull Request**: Bradley Grose <br>
 **Optimist**: David Keen <br>
 **Pessimist**: Colin Anderson <br>
-**Analyst**: Owen <br>
-**Graphics**: Xzavian <br>
+**Analyst**: Owen Bond <br>
+**Graphics**: Xzavian Slaughter <br>
 **Sounds**: Colin Anderson <br>
-**Front End Lead**: Xzavian Anderson <br>
+**Front End Lead**: Xzavian Slaughter <br>
 **Back End Lead**: Owen Bond <br>
 
