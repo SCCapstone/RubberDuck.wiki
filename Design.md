@@ -11,6 +11,7 @@
 ### Main Screen / Title Screen
 
 ### Game Play Screen
+![ingame-screen](https://user-images.githubusercontent.com/23508818/192168228-1036d17b-e902-4e06-bdc3-cd7a523ccb81.png)
 
 This is the game screen, showing what a random moment during play may look like.  There are enemies on the screen, walls to impede your progress, and coins to pick up and use in the customization and shop screens. In the top left, you can see your current score, and on the bottom left your abilities/powerups with their respective controls. On this screen, players will control Ducky using the mouse and keyboard, and can press escape to enter a pause screen allowing them to exit to the main menu.
 ### High Score Screen
