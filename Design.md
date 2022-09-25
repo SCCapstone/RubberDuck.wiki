@@ -1,4 +1,4 @@
-# Design for INSERT NAME HERE
+# Design for Duck In Space
 
 ## Color Pallet
 ![](https://user-images.githubusercontent.com/47512745/192154813-d6d2a318-3970-4392-8614-adfd8f5e74c1.png)
