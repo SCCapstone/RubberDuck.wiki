@@ -24,5 +24,5 @@ The high score screen will be displayed after all games are completed, the user 
 
 
 #### Resources
-![Blank Background](![image](https://user-images.githubusercontent.com/47512745/192162283-2bd6e3cd-d7a7-4c4f-8aaf-5e1b60506ec9.png))
+![Blank Background](https://user-images.githubusercontent.com/47512745/192162205-b2f6ce7a-5370-4d28-b640-680330f3f56a.jpg)
 ![Blank with Slide](https://user-images.githubusercontent.com/47512745/192162206-f5d887c7-886f-410d-a3df-e793113e617e.jpg)
