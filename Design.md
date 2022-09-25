@@ -1,10 +1,10 @@
 # Design for INSERT NAME HERE
 
 ## Color Pallet
-![](https://media.discordapp.net/attachments/1023297217005629505/1023303920216457256/Palette.png?width=895&height=671)
+![](https://user-images.githubusercontent.com/47512745/192154813-d6d2a318-3970-4392-8614-adfd8f5e74c1.png)
 
 ## Character
-![](https://media.discordapp.net/attachments/1023297217005629505/1023297927902412870/unknown.png?width=703&height=703)
+![](https://user-images.githubusercontent.com/47512745/192154812-f3051c8d-a056-4a8d-9743-2a8b09535c7d.png)
 
 ## Screens
 
@@ -13,9 +13,9 @@
 ### Game Play Screen
 
 ### High Score Screen
-![](https://media.discordapp.net/attachments/1023297217005629505/1023631758505283605/unknown.png?width=881&height=501)
+![](https://user-images.githubusercontent.com/47512745/192154836-3895d94f-6cf0-4619-85b7-cfb4dbfd4630.png)
 The high score screen will be displayed after all games are completed, the user gamer tag will be automatically added to the high score board when they achieve it and a sound will play indicating the new high shore, as well as the below screen. 
-![New High Score Screen](https://media.discordapp.net/attachments/1023297217005629505/1023632710926872726/unknown.png?width=881&height=500)
+![New High Score Screen](https://user-images.githubusercontent.com/47512745/192154837-50f03318-eae3-4e99-9eb7-161a82306c7b.png)
 
 ### Shop Screen
 
@@ -24,4 +24,4 @@ The high score screen will be displayed after all games are completed, the user 
 
 
 #### Resources
-![Blank Background](https://media.discordapp.net/attachments/1023297217005629505/1023626284493983874/unknown.png?width=881&height=497)
+![Blank Background](https://user-images.githubusercontent.com/47512745/192154811-10726b11-1167-42c9-8a06-0caa7afe7220.png)
