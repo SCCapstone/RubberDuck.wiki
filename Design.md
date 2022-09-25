@@ -14,7 +14,7 @@
 
 ### High Score Screen
 ![](https://user-images.githubusercontent.com/47512745/192162263-a62e2745-46d0-4b24-821e-8fc38c98a446.jpg)
-The high score screen will be displayed after all games are completed, the user gamer tag will be automatically added to the high score board when they achieve it and a sound will play indicating the new high shore, as well as the below screen. 
+The high score screen will be displayed after all games are completed, the user gamer tag will be automatically added to the high score board when they achieve it and a sound will play indicating the new high shore, as well as the below screen. There is the option to quit the game as well as to play again. 
 ![New High Score Screen](https://user-images.githubusercontent.com/47512745/192162209-474bf29c-f175-4365-aae7-cb46911ca721.jpg)
 
 ### Shop Screen
