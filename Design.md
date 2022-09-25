@@ -13,7 +13,7 @@
 ### Game Play Screen
 
 ### High Score Screen
-
+![](https://media.discordapp.net/attachments/1023297217005629505/1023631758505283605/unknown.png?width=881&height=501)
 ### Shop Screen
 
 ### Customization Screen
