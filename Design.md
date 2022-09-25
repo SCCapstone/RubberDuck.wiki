@@ -13,9 +13,9 @@
 ### Game Play Screen
 
 ### High Score Screen
-![](https://user-images.githubusercontent.com/47512745/192154836-3895d94f-6cf0-4619-85b7-cfb4dbfd4630.png)
+![](https://user-images.githubusercontent.com/47512745/192162263-a62e2745-46d0-4b24-821e-8fc38c98a446.jpg)
 The high score screen will be displayed after all games are completed, the user gamer tag will be automatically added to the high score board when they achieve it and a sound will play indicating the new high shore, as well as the below screen. 
-![New High Score Screen](https://user-images.githubusercontent.com/47512745/192154837-50f03318-eae3-4e99-9eb7-161a82306c7b.png)
+![New High Score Screen](https://user-images.githubusercontent.com/47512745/192162209-474bf29c-f175-4365-aae7-cb46911ca721.jpg)
 
 ### Shop Screen
 
@@ -24,4 +24,5 @@ The high score screen will be displayed after all games are completed, the user 
 
 
 #### Resources
-![Blank Background](https://user-images.githubusercontent.com/47512745/192154811-10726b11-1167-42c9-8a06-0caa7afe7220.png)
+![Blank Background](![image](https://user-images.githubusercontent.com/47512745/192162283-2bd6e3cd-d7a7-4c4f-8aaf-5e1b60506ec9.png))
+![Blank with Slide](https://user-images.githubusercontent.com/47512745/192162206-f5d887c7-886f-410d-a3df-e793113e617e.jpg)
