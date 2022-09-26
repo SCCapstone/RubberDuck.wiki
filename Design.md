@@ -14,6 +14,9 @@
 ![ingame-screen](https://user-images.githubusercontent.com/23508818/192168228-1036d17b-e902-4e06-bdc3-cd7a523ccb81.png)
 
 This is the game screen, showing what a random moment during play may look like.  There are enemies on the screen, walls to impede your progress, and coins to pick up and use in the customization and shop screens. In the top left, you can see your current score, and on the bottom left your abilities/powerups with their respective controls. On this screen, players will control Ducky using the mouse and keyboard, and can press escape to enter a pause screen allowing them to exit to the main menu.
+
+
+
 ### High Score Screen
 ![](https://user-images.githubusercontent.com/47512745/192162263-a62e2745-46d0-4b24-821e-8fc38c98a446.jpg)
 The high score screen will be displayed after all games are completed, the user gamer tag will be automatically added to the high score board when they achieve it and a sound will play indicating the new high shore, as well as the below screen. There is the option to quit the game as well as to play again. 
