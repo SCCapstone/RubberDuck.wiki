@@ -32,7 +32,7 @@ The high score screen will be displayed after all games are completed, the user 
 ### Settings Screen
 ![settings-screen](https://user-images.githubusercontent.com/77408062/192175534-ff7658df-590f-47e1-867c-fe42ab2d6a66.png)
 
-This is the settings screen where players can change their player name which is what shows up on the high score list. They also can turn the music or sound effects on or off for when they play the game. There are also three volume options so the player does not need to change the volume on their computer but can change it from the game instead.
+This is the settings screen where players can change their player name which is what shows up on the high score list. To do this they will click on the name in yellow and enter a nnew name. They also can turn the music or sound effects on or off for when they play the game by clicking the option that is not highlighted in yellow. There are also three volume options so the player does not need to change the volume on their computer but can change it from the game instead. Clicking the back button returns the player to the title screen.
 
 #### Resources
 ![Blank Background](https://user-images.githubusercontent.com/47512745/192162205-b2f6ce7a-5370-4d28-b640-680330f3f56a.jpg)
