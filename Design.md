@@ -26,6 +26,10 @@ The high score screen will be displayed after all games are completed, the user 
 ![New High Score Screen](https://user-images.githubusercontent.com/47512745/192162209-474bf29c-f175-4365-aae7-cb46911ca721.jpg)
 
 ### Shop and Customization Screen
+![equipped-sprite](https://user-images.githubusercontent.com/54293189/192177767-15565d07-999a-4568-b631-da933ee036d3.jpg)
+![unequipped-sprite](https://user-images.githubusercontent.com/54293189/192177774-2d506e6a-8298-4470-bf5e-5bc43f5d4071.jpg)
+![unowned-sprite](https://user-images.githubusercontent.com/54293189/192177776-fe96dfde-da25-4ac8-aeb2-13d1314b9744.jpg)
+This screen will be used for purchasing and equipping different character skins for more customization.
 
 ### Settings Screen
 ![settings-screen](https://user-images.githubusercontent.com/77408062/192175534-ff7658df-590f-47e1-867c-fe42ab2d6a66.png)
