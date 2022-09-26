@@ -9,6 +9,9 @@
 ## Screens
 
 ### Main Screen / Title Screen
+![title-screen](https://user-images.githubusercontent.com/77408062/192175498-a1f121e3-1131-415e-bb4b-b67bebb04d76.png)
+
+This is the title screen.
 
 ### Game Play Screen
 ![ingame-screen](https://user-images.githubusercontent.com/23508818/192168228-1036d17b-e902-4e06-bdc3-cd7a523ccb81.png)
@@ -25,6 +28,9 @@ The high score screen will be displayed after all games are completed, the user 
 ### Shop Screen
 
 ### Customization Screen
+
+### Settings Screen
+![settings-screen](https://user-images.githubusercontent.com/77408062/192175534-ff7658df-590f-47e1-867c-fe42ab2d6a66.png)
 
 
 
