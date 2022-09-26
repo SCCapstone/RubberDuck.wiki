@@ -11,12 +11,12 @@
 ### Main Screen / Title Screen
 ![title-screen](https://user-images.githubusercontent.com/77408062/192175498-a1f121e3-1131-415e-bb4b-b67bebb04d76.png)
 
-This is the title screen.
+This is the title screen which is the first screen the player sees when they load the game on their computer. There are four options the players can click on which will take them to different game screens. They can start the game to take them to the first level of gameplay. They can click customize to take them to where they can customize their duck or buy new customization options. They can click high scores to view the highest scores for the game and what player achieved them. They can also click settings to change their player name or audio settings.
 
 ### Game Play Screen
 ![ingame-screen](https://user-images.githubusercontent.com/23508818/192168228-1036d17b-e902-4e06-bdc3-cd7a523ccb81.png)
 
-This is the game screen, showing what a random moment during play may look like.  There are enemies on the screen, walls to impede your progress, and coins to pick up and use in the customization and shop screens. In the top left, you can see your current score, and on the bottom left your abilities/powerups with their respective controls. On this screen, players will control Ducky using the mouse and keyboard, and can press escape to enter a pause screen allowing them to exit to the main menu.
+This is the game screen, showing what a random moment during play may look like.  There are enemies on the screen, walls to impede your progress, and coins to pick up and use in the customization and shop screens. In the top left, you can see your current score, and on the bottom left your abilities/powerups with their respective controls. On this screen, players will control Ducky using the mouse and keyboard, and can press escape to enter a pause screen allowing them to exit to the main menu. There will be music playing on this screen.
 
 
 
@@ -32,7 +32,7 @@ The high score screen will be displayed after all games are completed, the user 
 ### Settings Screen
 ![settings-screen](https://user-images.githubusercontent.com/77408062/192175534-ff7658df-590f-47e1-867c-fe42ab2d6a66.png)
 
-
+This is the settings screen where players can change their player name which is what shows up on the high score list. They also can turn the music or sound effects on or off for when they play the game. There are also three volume options so the player does not need to change the volume on their computer but can change it from the game instead.
 
 #### Resources
 ![Blank Background](https://user-images.githubusercontent.com/47512745/192162205-b2f6ce7a-5370-4d28-b640-680330f3f56a.jpg)
