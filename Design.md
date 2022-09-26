@@ -25,9 +25,7 @@ This is the game screen, showing what a random moment during play may look like.
 The high score screen will be displayed after all games are completed, the user gamer tag will be automatically added to the high score board when they achieve it and a sound will play indicating the new high shore, as well as the below screen. There is the option to quit the game as well as to play again. 
 ![New High Score Screen](https://user-images.githubusercontent.com/47512745/192162209-474bf29c-f175-4365-aae7-cb46911ca721.jpg)
 
-### Shop Screen
-
-### Customization Screen
+### Shop and Customization Screen
 
 ### Settings Screen
 ![settings-screen](https://user-images.githubusercontent.com/77408062/192175534-ff7658df-590f-47e1-867c-fe42ab2d6a66.png)
