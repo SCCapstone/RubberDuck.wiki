@@ -1,0 +1,91 @@
+# Requriments
+
+Required 🌱 <br>
+Desired 🌿 <br>
+Aspirational 🌼<br>
+
+
+# 1 Screens
+1.1 Home Screen Accessibility🌱 <br>
+1.2 Store Screen  Accessibility🌱 <br>
+1.3 High Screen Accessibility🌱 <br>
+1.4 Game Screen Accessibility🌱 <br>
+1.5 Setting Screen Accessibility🌱 <br>
+1.6 Stats Screen Accessibility🌱 <br>
+
+# 2 Store
+2.1 Clickable Buttons to Navigate Shop🌱 <br>
+2.2 Various Options for Duck Color🌿<br>
+2.3 Various Options for Duck Hats🌿<br>
+2.4 Various Options for Duck Trails <br>
+2.5 Various Options for Duck Accessories🌿 <br>
+2.6 In Game Currency to buy/manage funds🌿<br>
+2.7 Return to Home Button🌱 <br>
+2.8 Preview of Duck in Current State🌱 <br>
+2.9 Backend saving of duck features🌱 <br>
+
+# 3 Setting Screen
+3.1 Volume Slider🌱 <br>
+3.2 Player Name Control🌱 <br>
+3.3 Music On/Off Toggle🌱 <br>
+3.4 Sound Effect On/Off Toggle🌿<br>
+3.5 Button to Return to home Screen🌱 <br>
+3.6 Backend Saving of Settings🌱 <br>
+3.7 Import Savings function🌿<br>
+3.8 Export Saving function🌿<br>
+3.9 Keymapping functionality🌿<br>
+
+# 4 High Score
+4.1 Load in High Scores from Backend File🌱 <br>
+4.2 Write in Scores to Backend File🌱 <br>
+4.3 Play Again Button🌱 <br>
+4.4 Quit to Home Screen Button🌱 <br>
+4.5 Quit Game Button🌱 <br>
+4.6 Top 3 High Scores are Different Color🌼 <br>
+4.7 Sound Effects for New High Score🌼<br>
+4.8 Special Sound Effects for Top Score🌿<br>
+
+#5 Game Play Screen
+5.1 Randomly Generated Obstacles🌱 <br>
+5.2 Randomly Generated Enemies🌱 <br>
+5.3 Enemies attack player (motion)🌿<br>
+5.4 Multiple Kinds of Enemies🌿<br>
+5.5 Levels from distance🌿<br>
+5.6 Coins that turn into currency🌿<br>
+5.7 Display of current currency amount🌱 <br>
+5.8 Display of current Score🌱 <br>
+5.9 Display of Buttons for Power Ups🌱 <br>
+5.10 Speed Powerup🌿<br>
+5.11 Immunity Powerup🌿<br>
+5.12 Free Motion of Ducks🌱<br>
+5.13 Trail Following Duck🌼<br>
+5.14 In Game Pause Menu Clicking Esc🌱 <br>
+5.15 Game over Screen🌱 <br>
+5.16 Replay Level just played🌼<br>
+5.17 Ability to share recording of game🌼<br>
+5.18 Ability to quit game abruptly🌱 <br>
+5.19 Gameplay Timer🌿<br>
+
+
+# 6 In Game Pause Menu
+6.1 Option to Resume Play🌱 <br>
+6.2 Option to Quit Game🌱 <br>
+6.3 Restart Game🌱 <br>
+
+# 7 Home Screen Options
+7.1 Title Screen Art🌿<br>
+7.2 Start Game Button🌱 <br>
+7.3 Customize Character Button🌱 <br>
+7.4 High Scores Screen Button🌱 <br>
+7.5 Settings Screen Button🌱 <br>
+7.6 Stats Screen Button🌱 <br>
+
+# 8 Stats Screen
+8.1 Distance Traveled🌿<br>
+8.2 Total Games Played🌿<br>
+8.3 Total Game Time🌿<br>
+8.4 Enemy Defeated🌿<br>
+8.4.1 Categories for Enemy Completed🌼<br>
+8.5 All Time Currency Amount🌿<br>
+8.6 Share to Social Media Function🌼<br>
+8.8 Return to Home Screen Button🌱<br> 
