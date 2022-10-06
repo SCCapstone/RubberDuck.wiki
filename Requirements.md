@@ -68,6 +68,8 @@ In the image, you can see conceptual examples of several of the following Game P
 5.15 Game over Screen🌱 <br>
 5.16 Replay Level just played🌼<br>
 5.17 Ability to share recording of game🌼<br>
+![GAMEOVERSCREEN](https://user-images.githubusercontent.com/23508818/194434685-5270a1b7-2daf-4b0a-b389-315ca429b6b6.png)
+
 5.18 Ability to quit game abruptly🌱 <br>
 5.19 Gameplay Timer🌿<br>
 5.20 Decrease Speed Fake Powerup🌼<br>
