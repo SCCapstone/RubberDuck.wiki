@@ -1,6 +1,6 @@
 ## Project Description
 
-Game Name: TBD once the game is fully decided
+Game Name: Ducks in Space
 Brief Description: Using PyGame, develop a side-scrolling procedural generated platformer with the goal of not getting swept away
 
 Platform: Desktop (Cross Platform)
