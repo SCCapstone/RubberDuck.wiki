@@ -1,4 +1,4 @@
-# Requriments
+# Requirements
 
 Required 🌱 <br>
 Desired 🌿 <br>
@@ -71,6 +71,8 @@ Aspirational 🌼<br>
 5.20 Decrease Speed Fake Powerup🌼<br>
 5.21 Layered Background to illustrate quick movement🌿 <br>
 5.22 Multiple types of obstacles🌿 <br>
+5.23 Boss Fights at end of level 🌼<br>
+5.24 Duck has multiple abilities to fight the enemies🌿 <br>
 
 # 6 In Game Pause Menu
 6.1 Option to Resume Play🌱 <br>
