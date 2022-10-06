@@ -48,7 +48,7 @@ Aspirational 🌼<br>
 4.7 Sound Effects for New High Score🌼<br>
 4.8 Special Sound Effects for Top Score🌿<br>
 
-#5 Game Play Screen
+# 5 Game Play Screen
 5.1 Randomly Generated Obstacles🌱 <br>
 5.2 Randomly Generated Enemies🌱 <br>
 5.3 Enemies attack player (motion)🌿<br>
