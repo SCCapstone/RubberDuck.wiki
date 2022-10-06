@@ -50,7 +50,7 @@ Aspirational 🌼<br>
 
 # 5 Game Play Screen
 ![ingame_examples](https://user-images.githubusercontent.com/23508818/194433081-1d8b89d2-04a5-487c-ac9a-e4ad723a627e.png)
-In the image, you can see conceptual examples of several of the following Game Play requirements. 
+In the image, you can see conceptual examples of several of the following Game Play requirements. <br> <br>
 5.1 Randomly Generated Obstacles🌱 <br>
 5.2 Randomly Generated Enemies🌱 <br>
 5.3 Enemies attack player (motion)🌿<br>
