@@ -1,6 +1,6 @@
 ## Project Description
 
-Game Name: Ducks in Space
+Game Name: Ducks in Spac.
 Brief Description: Using PyGame, develop a side-scrolling procedural generated platformer with the goal of not getting swept away
 
 Platform: Desktop (Cross Platform)
