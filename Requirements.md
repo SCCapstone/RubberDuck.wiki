@@ -17,12 +17,14 @@ Aspirational 🌼<br>
 2.1 Clickable Buttons to Navigate Shop🌱 <br>
 2.2 Various Options for Duck Color🌿<br>
 2.3 Various Options for Duck Hats🌿<br>
-2.4 Various Options for Duck Trails <br>
+2.4 Various Options for Duck Trails🌼 <br>
 2.5 Various Options for Duck Accessories🌿 <br>
 2.6 In Game Currency to buy/manage funds🌿<br>
 2.7 Return to Home Button🌱 <br>
 2.8 Preview of Duck in Current State🌱 <br>
 2.9 Backend saving of duck features🌱 <br>
+2.10 Various options for Backgrounds 🌼 <br>
+2.11 Specific unlockables that are only obtained by completing achievements 🌼 <br>
 
 # 3 Setting Screen
 3.1 Volume Slider🌱 <br>
@@ -34,6 +36,7 @@ Aspirational 🌼<br>
 3.7 Import Savings function🌿<br>
 3.8 Export Saving function🌿<br>
 3.9 Keymapping functionality🌿<br>
+3.10 Four Difficulty settings 🌼<br>
 
 # 4 High Score
 4.1 Load in High Scores from Backend File🌱 <br>
@@ -65,12 +68,15 @@ Aspirational 🌼<br>
 5.17 Ability to share recording of game🌼<br>
 5.18 Ability to quit game abruptly🌱 <br>
 5.19 Gameplay Timer🌿<br>
-
+5.20 Decrease Speed Fake Powerup🌼<br>
+5.21 Layered Background to illustrate quick movement🌿 <br>
+5.22 Multiple types of obstacles🌿 <br>
 
 # 6 In Game Pause Menu
 6.1 Option to Resume Play🌱 <br>
 6.2 Option to Quit Game🌱 <br>
 6.3 Restart Game🌱 <br>
+6.4 Able to change settings from pause screen🌿 <br>
 
 # 7 Home Screen Options
 7.1 Title Screen Art🌿<br>
@@ -79,6 +85,7 @@ Aspirational 🌼<br>
 7.4 High Scores Screen Button🌱 <br>
 7.5 Settings Screen Button🌱 <br>
 7.6 Stats Screen Button🌱 <br>
+7.7 Current session runtime🌿 <br>
 
 # 8 Stats Screen
 8.1 Distance Traveled🌿<br>
@@ -88,4 +95,6 @@ Aspirational 🌼<br>
 8.4.1 Categories for Enemy Completed🌼<br>
 8.5 All Time Currency Amount🌿<br>
 8.6 Share to Social Media Function🌼<br>
-8.8 Return to Home Screen Button🌱<br> 
+8.7 Return to Home Screen Button🌱<br> 
+8.8 Average Game Time 🌼<br>
+8.9 Average Points Scored 🌼<br>
