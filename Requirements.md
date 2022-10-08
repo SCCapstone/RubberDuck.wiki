@@ -83,6 +83,7 @@ In the image, you can see conceptual examples of several of the following Game P
 6.2 Option to Quit Game🌱 <br>
 6.3 Restart Game🌱 <br>
 6.4 Able to change settings from pause screen🌿 <br>
+![Screenshot 2022-10-08 133335](https://user-images.githubusercontent.com/47512745/194720255-489f5551-1ef4-4c12-8cb9-8a6701dd68c6.jpg)
 
 # 7 Home Screen Options
 7.1 Title Screen Art🌿<br>
