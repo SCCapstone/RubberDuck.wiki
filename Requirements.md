@@ -110,3 +110,5 @@ In the image, you can see conceptual examples of several of the following Game P
 8.7 Return to Home Screen Button🌱<br> 
 8.8 Average Game Time 🌼<br>
 8.9 Average Points Scored 🌼<br>
+8.10 Quit Game Button
+![Screenshot 2022-10-08 134430](https://user-images.githubusercontent.com/47512745/194720637-0a77c4e9-6a92-4f5d-bfd5-7bd957a518a9.jpg)
