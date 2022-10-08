@@ -47,6 +47,11 @@ Aspirational 🌼<br>
 4.6 Top 3 High Scores are Different Color🌼 <br>
 4.7 Sound Effects for New High Score🌼<br>
 4.8 Special Sound Effects for Top Score🌿<br>
+4.9 Different Screens for Viewing high score vs new 🌿<br>
+4.10 Larger Font for New High Score 🌿<br>
+4.11 Display top 10 High Scores 🌱 <br>
+![Screenshot 2022-10-08 133644](https://user-images.githubusercontent.com/47512745/194720378-1fb5197d-1d1c-4306-8699-8e5608c12a32.jpg)
+![sda](https://user-images.githubusercontent.com/47512745/194720467-9c9ebdb5-c515-43a6-93f3-afedd769842e.jpg)
 
 # 5 Game Play Screen
 ![ingame_examples](https://user-images.githubusercontent.com/23508818/194433081-1d8b89d2-04a5-487c-ac9a-e4ad723a627e.png)
