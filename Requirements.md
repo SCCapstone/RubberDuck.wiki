@@ -28,7 +28,7 @@ Aspirational 🌼<br>
 ![image](https://user-images.githubusercontent.com/54293189/194771086-c776d5b4-2e19-4e00-b976-4d4e931b3eb8.png)
 <br>
 
-# 3 Setting Screen
+# 3 Settings Screen
 3.1 Volume Slider🌱 <br>
 3.2 Player Name Control🌱 <br>
 3.3 Music On/Off Toggle🌱 <br>
