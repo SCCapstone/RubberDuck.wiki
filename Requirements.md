@@ -101,7 +101,8 @@ In the image, you can see conceptual examples of several of the following Game P
 7.5 Settings Screen Button🌱 <br>
 7.6 Stats Screen Button🌱 <br>
 7.7 Current session runtime🌿 <br>
-![title-screen](https://user-images.githubusercontent.com/77408062/192175498-a1f121e3-1131-415e-bb4b-b67bebb04d76.png)
+![](https://user-images.githubusercontent.com/77408062/194784089-33de0ce1-dbe2-41ea-9a1c-f1fb3161ab4f.png)
+
 
 
 # 8 Stats Screen
