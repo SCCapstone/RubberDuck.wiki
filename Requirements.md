@@ -24,7 +24,9 @@ Aspirational 🌼<br>
 2.8 Preview of Duck in Current State🌱 <br>
 2.9 Backend saving of duck features🌱 <br>
 2.10 Various options for Backgrounds 🌼 <br>
-2.11 Specific unlockables that are only obtained by completing achievements 🌼 <br>
+2.11 Specific unlockables that are only obtained by completing achievements 🌼 
+![image](https://user-images.githubusercontent.com/54293189/194771086-c776d5b4-2e19-4e00-b976-4d4e931b3eb8.png)
+<br>
 
 # 3 Setting Screen
 3.1 Volume Slider🌱 <br>
