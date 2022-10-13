@@ -1,5 +1,5 @@
 1. List all the languages/frameworks/libraries/services/APIs you plan to use. Explain how they will tie together. For example: This will be a native Android app written in Kotlin, using the android.graphics library, using firebase real-time database for cloud data, and firebase authentication for user accounts.
-2. What package/build manager will you use? npm, gradle, yarn, flutter, pipenv, etc.
+
 ## Build Procedure:
 Code will be built using the following command utilizing PyInstaller to make a single file executable app
 ````
