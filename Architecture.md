@@ -11,7 +11,7 @@ Python Libraries
 - os (Backened management with the device for game operation)
 
 Graphics
-- Graphics will be made in 
+- Graphics will be made in Adobe Illustrator
 
 
 ## Build Procedure:
