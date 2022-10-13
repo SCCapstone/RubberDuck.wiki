@@ -11,3 +11,4 @@
 [User Stories](https://github.com/SCCapstone/RubberDuck/wiki/User-Stories) <br>
 [Design](https://github.com/SCCapstone/RubberDuck/wiki/Design)<br>
 [Requirements](https://github.com/SCCapstone/RubberDuck/wiki/Requirements)
+[Architecture](https://github.com/SCCapstone/RubberDuck/wiki/Architecture)
