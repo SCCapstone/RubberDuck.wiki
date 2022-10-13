@@ -40,3 +40,13 @@ Will hold all of the users purchases and currency balance for upgrades and thing
 ## Views and Description
 
 ## Assigning Roles
+All Issues Have Been assigned, below is an overview of tasks and who will do them (broadly)
+- Game Build to Executable (Bradley)
+- JSON/Backend Management (Bradley)
+- Menu and Nav Controls (Xvavian)
+- GamePlay Controls (Owen)
+- GamePlay Dipslay Features/Coins (David)
+- ShopControls (Colin)
+- In Game Pause (Bradley)
+- Game Over Screen (Colin)
+- Settings (David)
