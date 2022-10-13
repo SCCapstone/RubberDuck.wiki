@@ -23,5 +23,20 @@ python -m PyInstaller --onefile <<FileName>>.py
 ## Models
 
 ## Maintain State
+The app will have a maintained state using 5 JSON files for reading and 4 for writing to (Default not written to)
+
+### Files
+#### HighScore.json
+Will hold the top 10 high scores and be written over if new scores are added. Will hold them in top to bottom order with name, score, date time.
+#### UserSetting.json
+Will hold all of the user settings including ones that are still the same as default
+#### DefaultSetting.json
+A read only file that holds the games default settings in it
+#### GameStat.json
+Will be updated after every game with new stats to be displayed on the game stat screen
+#### CurrencyShop.jsonm
+Will hold all of the users purchases and currency balance for upgrades and things of that nature
 
 ## Views and Description
+
+## Assigning Roles
