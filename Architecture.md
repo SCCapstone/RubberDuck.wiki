@@ -19,6 +19,9 @@ Code will be built using the following command utilizing PyInstaller to make a s
 ````
 python -m PyInstaller --onefile <<FileName>>.py
 ````
-3. List what each person will work on. Everyone must make significant code contributions, or they will fail the class, see [Syllabus](https://capstone.cse.sc.edu/490syllabus/).
-4. Make sure all the images (if any) are embedded in the wiki page and hosted at GitHub.
-5. Make sure the wiki page is easy to read.
+
+## Models
+
+## Maintain State
+
+## Views and Description
