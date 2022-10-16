@@ -34,7 +34,7 @@ Will hold all of the user settings including ones that are still the same as def
 A read only file that holds the games default settings in it
 #### GameStat.json
 Will be updated after every game with new stats to be displayed on the game stat screen
-#### CurrencyShop.jsonm
+#### CurrencyShop.json
 Will hold all of the users purchases and currency balance for upgrades and things of that nature
 
 ## Views and Description
@@ -45,7 +45,7 @@ All Issues Have Been assigned, below is an overview of tasks and who will do the
 - JSON/Backend Management (Bradley)
 - Menu and Nav Controls (Xvavian)
 - GamePlay Controls (Owen)
-- GamePlay Dipslay Features/Coins (David)
+- GamePlay Display Features/Coins (David)
 - ShopControls (Colin)
 - In Game Pause (Bradley)
 - Game Over Screen (Colin)
