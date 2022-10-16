@@ -20,7 +20,10 @@ Code will be built using the following command utilizing PyInstaller to make a s
 python -m PyInstaller --onefile <<FileName>>.py
 ````
 
-## Models
+## Model
+![UML](https://user-images.githubusercontent.com/23508818/196057199-d3ecce91-4a4b-430a-bdd3-cf95e67904b7.png)
+
+There will be a game menu class for use in all non-gameplay screens,  a gameplay class, a player class, a class for each enemy type, and a level class. The gameplay class will have a main run loop that will handle all interactions, such as player input, collisions, and point handling. It will also be responsible for blitting the correct images and information onto the screen.  The other classes will hold their own information to be easily accessed and tracked, and be able to perform calculations and functions on their own data. 
 
 ## Maintain State
 The app will have a maintained state using 5 JSON files for reading and 4 for writing to (Default not written to)
