@@ -25,6 +25,13 @@ python -m PyInstaller --onefile <<FileName>>.py
 
 There will be a game menu class for use in all non-gameplay screens,  a gameplay class, a player class, a class for each enemy type, and a level class. The gameplay class will have a main run loop that will handle all interactions, such as player input, collisions, and point handling. It will also be responsible for blitting the correct images and information onto the screen.  The other classes will hold their own information to be easily accessed and tracked, and be able to perform calculations and functions on their own data. 
 
+# Front End
+![FrontEndViews](https://user-images.githubusercontent.com/77251397/196059689-215948e4-fa43-4243-9175-e0805538b7b9.jpg)
+![FrontEndSprites](https://user-images.githubusercontent.com/77251397/196059692-ab071d11-c140-4c8c-b3d4-5eca5a98cea3.jpg)
+
+Made UML for Front End Specific version of players, enemies, and gameplay screens that will be merged at a later date. Front End attributes/designations can be directly outlined from UML diagram. 
+
+
 ## Maintain State
 The app will have a maintained state using 5 JSON files for reading and 4 for writing to (Default not written to)
 
@@ -46,7 +53,7 @@ Will hold all of the users purchases and currency balance for upgrades and thing
 All Issues Have Been assigned, below is an overview of tasks and who will do them (broadly)
 - Game Build to Executable (Bradley)
 - JSON/Backend Management (Bradley)
-- Menu and Nav Controls (Xvavian)
+- Menu and Nav Controls (Xzavian)
 - GamePlay Controls (Owen)
 - GamePlay Display Features/Coins (David)
 - ShopControls (Colin)
