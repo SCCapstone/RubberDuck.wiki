@@ -51,7 +51,7 @@ Will hold all of the users purchases and currency balance for upgrades and thing
 When you load up the game the following menu will show up to allow for the control of where to go. This is the main menu screen and is the hub for the game. In the backend, data is loaded into the game to create a maintained state.
 <img width="705" alt="194784089-33de0ce1-dbe2-41ea-9a1c-f1fb3161ab4f" src="https://user-images.githubusercontent.com/47512745/196064452-ebbefa46-8689-40e5-8bbc-baca0dc58dc6.png">
 
-Starting in the top right you can navigate to the stastics page to see all of your statistics
+Starting in the top left you can navigate to the stastics page to see all of your statistics
 ![194720637-0a77c4e9-6a92-4f5d-bfd5-7bd957a518a9](https://user-images.githubusercontent.com/47512745/196064473-5d13ed30-9c22-47dd-91c2-f90472f2fbd4.jpg)
 
 Back on the home menu, you can go to the store/customization menu. In the game play you can collect coins and those coins can be used to upgrade the style of your character through accessories like skins, hats, trails, and backgrounds which are all purchased and set in the shop.
