@@ -57,7 +57,7 @@ Starting in the top left you can navigate to the stastics page to see all of you
 Back on the home menu, you can go to the store/customization menu. In the game play you can collect coins and those coins can be used to upgrade the style of your character through accessories like skins, hats, trails, and backgrounds which are all purchased and set in the shop.
 ![194771086-c776d5b4-2e19-4e00-b976-4d4e931b3eb8](https://user-images.githubusercontent.com/47512745/196064532-8abbe101-a201-44ce-9c0a-79121e0bd443.png)
 
-You can also go to the settings page and set the bellow settings, also allowing you to export and import settings between different game instances
+You can also go to the settings page and set the below settings, also allowing you to export and import settings between different game instances
 ![194772149-d596c655-c76e-4b97-80b5-6f671212a76e](https://user-images.githubusercontent.com/47512745/196064563-cdf158c9-0d82-482d-bc2a-c7e0166b973b.png)
 
 You can also access the high score board to see the local high score for the local device, with various sounds and effects when you get a new high score.
