@@ -12,3 +12,8 @@
 [Design](https://github.com/SCCapstone/RubberDuck/wiki/Design)<br>
 [Requirements](https://github.com/SCCapstone/RubberDuck/wiki/Requirements)<br>
 [Architecture](https://github.com/SCCapstone/RubberDuck/wiki/Architecture)
+
+## Ethical, Legal, and Security Considerations
+[Ethical Issues](https://github.com/SCCapstone/RubberDuck/wiki/Ethical-Issues) <br>
+[Legal Issues](https://github.com/SCCapstone/RubberDuck/wiki/Legal-Issues) <br>
+[Security Issues](https://github.com/SCCapstone/RubberDuck/wiki/Security-Issues) <br>
