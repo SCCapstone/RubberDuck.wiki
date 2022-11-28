@@ -1,5 +1,5 @@
 ## Frameworks and Libraries
-The code will written in Python mainly utilizing the PyGame Engine. In addition, work will be done utilizing JSON files for data managament between uses of the application. The following python libraries will be used in edition to Python 3.10 (Current Most Up to Date 10/13/20222). All code will be written using Pep8 Notation [Link](https://peps.python.org/pep-0008/). 
+The code will written in Python mainly utilizing the PyGame Engine. In addition, work will be done utilizing JSON files for data managament between uses of the application. The following python libraries will be used in addition to Python 3.10 (Current Most Up to Date 10/13/20222). All code will be written using Pep8 Notation [Link](https://peps.python.org/pep-0008/). 
 
 Python Libraries
 - PyGame (Main Game Engine and Graphics Support)
